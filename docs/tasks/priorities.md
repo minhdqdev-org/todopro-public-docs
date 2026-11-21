@@ -30,19 +30,12 @@ Add a priority token anywhere in the line. It is stripped from the title.
 | `p1` `p2` `p3` `p4` | That priority |
 | `!!1` `!!2` `!!3` `!!4` | That priority |
 | `!!!` | P1 |
-| `urgent` | P1 |
-| `high` | P2 |
-| `medium` | P3 |
-| `low` | P4 |
 
 ```
 Call the supplier tomorrow p1
-Tidy the shared drive low
+Tidy the shared drive p4
 Fix the broken link !!!
 ```
-
-!!! note
-    The word aliases only take effect when they read as a priority instruction. Write the task the way you naturally would and check the priority TodoPro assigned before you save.
 
 ### In the task editor
 

@@ -25,7 +25,6 @@ That single line creates a task titled **"Email Sam about the deck"**, due tomor
 | Label | `@name` | `@email` `@errand` (repeat for several) |
 | Priority | `p1`–`p4` | `p1` `p3` |
 | Priority (alternate) | `!!1`–`!!4`, `!!!` | `!!2`, `!!!` is the same as `p1` |
-| Priority (words) | `urgent` `high` `medium` `low` | `urgent` = P1, `low` = P4 |
 | Due date (relative) | plain words | `today` `tomorrow` `tmr` `tom` `in 3 days` `next week` |
 | Due date (weekday) | weekday name | `monday` `next friday` |
 | Due date (calendar) | date | `jan 5` `5 jan` `2026-01-05` |
@@ -45,7 +44,7 @@ Names for projects and labels are single words. Use `#ProjectName` rather than `
 Take this line:
 
 ```text
-Draft the quarterly report every! 2 weeks {jan 5} #Reports @writing urgent !1d before
+Draft the quarterly report every! 2 weeks {jan 5} #Reports @writing p1 !1d before
 ```
 
 Here is what each piece does:
@@ -57,7 +56,7 @@ Here is what each piece does:
 | `{jan 5}` | Deadline of 5 January (Pro) |
 | `#Reports` | Goes into the Reports project |
 | `@writing` | Tagged with the writing label |
-| `urgent` | Priority P1 |
+| `p1` | Priority P1 |
 | `!1d before` | Reminder one day before it is due |
 
 The saved task is titled just **"Draft the quarterly report"**. Everything else lives in its proper field, where you can search, filter, and sort on it.
